@@ -1,0 +1,36 @@
+name: gfmd
+seed: 0
+num_nodes: 128
+num_features: 6
+num_steps: 624
+train_steps: 374
+val_steps: 100
+test_steps: 150
+purge_horizon: 4
+frequency: weekly
+feature_names: [price, supply, demand, logistics, weather, policy]
+model:
+  lag_max: 8
+  bilstm_hidden: 128
+  bilstm_layers: 2
+  gru_hidden: 256
+  gru_layers: 2
+  gnn_layers: 3
+  dropout: 0.1
+  mlp_hidden: 128
+  alpha: 0.05
+  beta: 1.05
+  top_k_edges: 5
+training:
+  epochs: 200
+  batch_size: 64
+  lr: 0.0003
+  weight_decay: 0.0001
+  lag_epochs: 100
+  lag_lr: 0.001
+  seeds: [0, 1, 2, 3, 4]
+llm:
+  enabled: false
+  model_name: Qwen/Qwen2.5-7B-Instruct
+  max_new_tokens: 256
+  context_tokens: 256

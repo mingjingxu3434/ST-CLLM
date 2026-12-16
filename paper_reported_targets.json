@@ -1,0 +1,12 @@
+{
+  "CNASC": {"MAE": 8.07, "RMSE": 10.38, "F1": 0.836, "CGP": 0.761},
+  "GFMD": {"MAE": 9.54, "RMSE": 12.07, "F1": 0.819, "CGP": 0.748},
+  "CNASC_ablation": {
+    "Full ST-CLLM": {"MAE": 8.07, "F1": 0.836},
+    "w/o LLM Module": {"MAE": 9.42, "F1": 0.791},
+    "Static Graph": {"MAE": 10.21, "F1": 0.771},
+    "w/o LLM & Static Graph": {"MAE": 10.21, "F1": 0.749},
+    "w/o Causal Graph": {"MAE": 11.34, "F1": 0.758},
+    "w/o ST Encoding": {"MAE": 11.83, "F1": 0.744}
+  }
+}
