@@ -29,7 +29,7 @@ python experiments/run_experiment.py --config configs/cnasc.yaml
 python experiments/run_experiment.py --config configs/gfmd.yaml
 ```
 
-## Run on real processed data
+## Run on data
 
 ```bash
 python experiments/run_experiment.py --config configs/cnasc.yaml --data data/processed/cnasc_real.npz
