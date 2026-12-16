@@ -11,4 +11,3 @@
 9. **Evaluate** MAE, RMSE, decision F1, CGP where a reference causal graph is available.
 10. **Run ablation/robustness/sensitivity** and regenerate figures.
 
-The code distinguishes exact paper-specified operations from implementation choices that were not disclosed in the manuscript.
